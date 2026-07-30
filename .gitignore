@@ -1,0 +1,18 @@
+# Personal workspace (keep its guidance tracked)
+workspace/*
+!workspace/README.md
+
+# Local secrets and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
